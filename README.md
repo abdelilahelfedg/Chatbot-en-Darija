@@ -18,9 +18,6 @@ Le modèle est évalué avec plusieurs métriques de NLP (BERTScore, BLEU, ROUGE
   - **BERTScore**
   - **BLEU**
   - **ROUGE**
-- **Chatbot Darija** :
-  - Génération cohérente basée sur un corpus QA réel
-  - Interface web simple et réactive
 - Dataset utilisé :  
   👉 https://huggingface.co/datasets/AbdelilahFdg/QA
 
